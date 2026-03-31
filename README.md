@@ -1,3 +1,14 @@
+# Performance Guidelines
+
+This is a large monorepo (~2000 files). To avoid excessive token usage: - Do NOT read source files before running build/setup commands - Trust the build system — run `make setup` directly when needed - Only read files that are directly relevant to the user's question - Avoid tracing import chains or dependency trees unless explicitly asked
+
+# Development Guide
+
+## Prerequisites
+
+Run `make setup` to install dependencies and configure git hooks.
+This is required for the pre-commit linter to work correctly.
+
 # OpenCTEM Platform
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=next.js)](https://nextjs.org)
