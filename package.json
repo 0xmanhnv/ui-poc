@@ -18,18 +18,8 @@
     "test:coverage": "vitest --coverage",
     "test:watch": "vitest --watch",
     "generate-secret": "npx tsx scripts/generate-secret.ts",
-    "prepare": "husky",
     "install": "npm run postinstall",
     "postinstall": "node scripts/postinstall.js"
-  },
-  "lint-staged": {
-    "*.{ts,tsx}": [
-      "eslint --fix",
-      "prettier --write"
-    ],
-    "*.{json,md,yml,yaml}": [
-      "prettier --write"
-    ]
   },
   "dependencies": {
   },
